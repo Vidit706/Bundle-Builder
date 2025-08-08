@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bundle Builder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-frame">
+      <div class="page-inner">
+        <header class="page-header">
+          <h1 class="main-title">Buy 3 and Save 30%</h1>
+        </header>
+
+        <main class="builder">
+          <section id="products" class="products" aria-label="Product list">
+            <article
+              class="product-card"
+              data-id="1"
+              data-name="Tie-Dye Lounge Set"
+              data-price="150"
+              data-img="assets/product-1.jpg"
+            >
+              <div class="imgwrap">
+                <img src="assets/product-1.jpg" alt="Tie-Dye Lounge Set" />
+              </div>
+              <div class="meta">
+                <div class="title">Tie-Dye Lounge Set</div>
+                <div class="price">$150.00</div>
+              </div>
+              <button class="toggle-btn" aria-pressed="false">
+                <span class="label">Add to Bundle</span
+                ><span class="plus">+</span>
+              </button>
+            </article>
+
+            <article
+              class="product-card"
+              data-id="2"
+              data-name="Sunburst Tracksuit"
+              data-price="150"
+              data-img="assets/product-2.jpg"
+            >
+              <div class="imgwrap">
+                <img src="assets/product-2.jpg" alt="Sunburst Tracksuit" />
+              </div>
+              <div class="meta">
+                <div class="title">Sunburst Tracksuit</div>
+                <div class="price">$150.00</div>
+              </div>
+              <button class="toggle-btn" aria-pressed="false">
+                <span class="label">Add to Bundle</span
+                ><span class="plus">+</span>
+              </button>
+            </article>
+
+            <article
+              class="product-card"
+              data-id="3"
+              data-name="Retro Red Streetwear"
+              data-price="150"
+              data-img="assets/product-3.jpg"
+            >
+              <div class="imgwrap">
+                <img src="assets/product-3.jpg" alt="Retro Red Streetwear" />
+              </div>
+              <div class="meta">
+                <div class="title">Retro Red Streetwear</div>
+                <div class="price">$150.00</div>
+              </div>
+              <button class="toggle-btn" aria-pressed="false">
+                <span class="label">Add to Bundle</span
+                ><span class="plus">+</span>
+              </button>
+            </article>
+
+            <article
+              class="product-card"
+              data-id="4"
+              data-name="Urban Sportwear Combo"
+              data-price="150"
+              data-img="assets/product-4.jpg"
+            >
+              <div class="imgwrap">
+                <img src="assets/product-4.jpg" alt="Urban Sportwear Combo" />
+              </div>
+              <div class="meta">
+                <div class="title">Urban Sportwear Combo</div>
+                <div class="price">$150.00</div>
+              </div>
+              <button class="toggle-btn" aria-pressed="false">
+                <span class="label">Add to Bundle</span
+                ><span class="plus">+</span>
+              </button>
+            </article>
+
+            <article
+              class="product-card"
+              data-id="5"
+              data-name="Oversized Knit & Coat"
+              data-price="150"
+              data-img="assets/product-5.jpg"
+            >
+              <div class="imgwrap">
+                <img src="assets/product-5.jpg" alt="Oversized Knit & Coat" />
+              </div>
+              <div class="meta">
+                <div class="title">Oversized Knit & Coat</div>
+                <div class="price">$150.00</div>
+              </div>
+              <button class="toggle-btn" aria-pressed="false">
+                <span class="label">Add to Bundle</span
+                ><span class="plus">+</span>
+              </button>
+            </article>
+
+            <article
+              class="product-card"
+              data-id="6"
+              data-name="Chic Monochrome Blazer"
+              data-price="150"
+              data-img="assets/product-6.jpg"
+            >
+              <div class="imgwrap">
+                <img src="assets/product-6.jpg" alt="Chic Monochrome Blazer" />
+              </div>
+              <div class="meta">
+                <div class="title">Chic Monochrome Blazer</div>
+                <div class="price">$150.00</div>
+              </div>
+              <button class="toggle-btn" aria-pressed="false">
+                <span class="label">Add to Bundle</span
+                ><span class="plus">+</span>
+              </button>
+            </article>
+          </section>
+          <aside class="sidebar" aria-label="Bundle sidebar">
+            <div class="sidebar-inner">
+              <h2 class="sidebar-title">Create a Bundle</h2>
+              <p class="sidebar-sub">
+                Add at least <strong>3</strong> products and
+                <strong>Save 30%</strong>.
+              </p>
+
+              <div class="progress-row">
+                <div class="progress-label">
+                  <span id="count">0</span>/3 Items Added
+                </div>
+                <div class="progress-bar" aria-hidden="true">
+                  <div id="progress-fill" class="progress-fill"></div>
+                </div>
+              </div>
+
+              <div id="selected-list" class="selected-list" aria-live="polite">
+              </div>
+
+              <div class="summary">
+                <div class="line">
+                  <span>Discount</span><span id="discount">- $0.00</span>
+                </div>
+                <div class="line total">
+                  <span>Subtotal</span><span id="subtotal">$0.00</span>
+                </div>
+              </div>
+
+              <button id="cta" class="cta" disabled>
+                <span id="cta-label">Add 3 Items to Proceed</span>
+              </button>
+            </div>
+          </aside>
+        </main>
+
+        <div id="toast" class="toast" role="status" aria-live="polite">
+          <div class="toast-inner">Added to Cart ✓</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
